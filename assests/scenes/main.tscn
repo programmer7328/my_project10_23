@@ -593,6 +593,8 @@ position = Vector2(-806, 152)
 texture_filter = 1
 position = Vector2(1288, -784)
 sprite_frames = SubResource("SpriteFrames_w3gxv")
+frame = 2
+frame_progress = 1.0
 
 [node name="Area2D" type="Area2D" parent="door" unique_id=146984839]
 
@@ -643,7 +645,7 @@ polygon = PackedVector2Array(-121.103645, -87.753746, 80.52219, -86.01379, -6.58
 uv = PackedVector2Array(-84.5, -67, 34.5, -74, 38.39395, 2.636917, -4.4309998, 7.144806, -7.436249, -52.96038, -73.55194, -48.45249, -72.04932, 7.144806, -92.33484, 6.3934937)
 
 [node name="Water" parent="." unique_id=913257318 instance=ExtResource("6_goqih")]
-position = Vector2(1230, 361)
+position = Vector2(1244, 361)
 
 [node name="Traps" type="Node2D" parent="." unique_id=1654605604]
 
